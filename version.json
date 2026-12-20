@@ -1,5 +1,5 @@
 ﻿{
-  "version": "2.0.2.0",
+  "version": "2.0.3.0",
   "url": "https://raw.githubusercontent.com/TroniePh/KhaiBaoTamTru-Updates/main/SmileGuestInfo.ConfigUi.dll",
-  "notes": "v2.0.2.0 - Cho phep moi tai khoan SMILE dang hoat dong vao Cau hinh"
+  "notes": "v2.0.3.0 - Fix loi tai SMLMD5.dll (0x80131515) khi chay qua o mang hoac file tai ve"
 }
